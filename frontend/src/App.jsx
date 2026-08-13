@@ -1,7 +1,7 @@
 import { Route, Routes } from "react-router-dom";
-import Signup from "./pages/signup.jsx";
+import Signup from "./pages/Signup.jsx";
 import Verify from "./pages/Verify";
-import Login from "./pages/login";
+import Login from "./pages/Login";
 import Order from "./pages/Order.jsx";
 import AdminLogin from "./pages/AdminLogin.jsx";
 import AdminDashboard from "./pages/AdminDashboard.jsx";
