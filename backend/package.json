@@ -9,12 +9,14 @@
     "node-cron": "^4.6.0",
     "nodemailer": "^9.0.3",
     "nodemon": "^3.1.14",
+    "pizza-delivery": "file:..",
     "razorpay": "^2.9.8"
   },
   "devDependencies": {
     "nodemon": "^3.1.14"
   },
   "scripts": {
-    "dev": "nodemon server.js"
+    "dev": "nodemon server.js",
+    "start": "node server.js"
   }
 }

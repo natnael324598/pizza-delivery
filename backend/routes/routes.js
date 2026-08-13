@@ -19,9 +19,7 @@ router.get("/verify",verify);
 router.post("/userlogin",signin)
 router.post("/forgot-password", forgotPassword);
 router.post("/reset-password", resetPassword);
-router.get("/", requireAuth, (req, res) => {
-  res.json({ message: "This is protected data", user: req.user });
-});
+
 router.get("/admin/orders", requireAdmin, getAllOrders);
 router.put("/admin/orders/:id/status", requireAdmin, updateOrderStatus);
 router.get("/pizza-options", getPizzaOptions);
