@@ -8,6 +8,7 @@ import { checkLowStock } from "./jobs/inventoryAlert.js";
 import path from "path";
 
 const app = express();
+const PORT = process.env.PORT || 3000;
 const __dirname = path.resolve();
 if (process.env.NODE_ENV !== "production") {
   app.use(cors());
@@ -27,9 +28,9 @@ if (process.env.NODE_ENV === "production") {
 }
 
 connectDB().then(() => {
-  app.listen(3000, () => {
-    console.log("server running on port 3000");
-  });
+  app.listen(PORT, () => {
+  console.log(`server running on port ${PORT}`);
+});
   cron.schedule("*/15 * * * *", () => {
     console.log("[cron] Running inventory low-stock check...");
     checkLowStock();
